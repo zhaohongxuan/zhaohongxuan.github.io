@@ -1,9 +1,12 @@
 ---
 title: 《庄子·养生主》读书笔记 — 庖丁解牛
 date: 2026-08-18 21:00:00
-notebook: reading
+collection:
+  profile: notebook
+  id: reading
 tags: [读书笔记, 哲学]
-pin: false
+listing:
+  priority: 0
 excerpt: 庖丁解牛讲的不只是技，更是"依乎天理"的处事方式——顺着事物的纹理用力，而不是硬碰硬。
 ---
 

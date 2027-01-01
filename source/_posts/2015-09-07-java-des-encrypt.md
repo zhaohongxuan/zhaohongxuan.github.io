@@ -3,7 +3,7 @@ layout: post
 title:  "Java中使用DES对称加解密"
 keywords: "java"
 date: 2015-09-07
-category: java
+categories: java
 tags: java
 ---
 

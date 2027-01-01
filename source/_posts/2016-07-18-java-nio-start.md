@@ -3,7 +3,7 @@ layout: post
 title: Java NIO创建步骤
 date: 2016-07-18
 tags: java/nio
-category: java
+categories: java
 ---
 
 

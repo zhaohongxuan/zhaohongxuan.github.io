@@ -2,7 +2,7 @@
 title: 使用chezmoi管理dotfiles
 date: 2022-08-05 13:35
 tags: [dotfiles,chezmoi]
-category: 工具效率
+categories: 工具效率
 ---
 
 ## 为什么要管理dotfiles？

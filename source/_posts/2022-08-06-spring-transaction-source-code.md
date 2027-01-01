@@ -2,7 +2,7 @@
 title: Spring @Transactional是如何工作的？
 date: 2022-08-06 15:46
 tags: [java,spring]
-category: 源码解析
+categories: 源码解析
 ---
 
 ## Spring事务使用

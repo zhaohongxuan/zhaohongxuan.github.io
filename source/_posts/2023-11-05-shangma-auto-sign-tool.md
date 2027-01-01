@@ -2,7 +2,7 @@
 title: 上海马拉松自动签到工具
 date: 2023-11-05 09:22
 tags: 跑步
-category: 工具效率
+categories: 工具效率
 ---
 
 ![254017014-2ea91157-452f-4113-887b-a6de8e14cf08-2](https://github.com/zhaohongxuan/shangma_auto_sign/assets/8613196/702b57e1-eb15-4acb-b0ab-8cab448c6003)

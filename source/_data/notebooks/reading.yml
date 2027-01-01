@@ -1,5 +1,11 @@
-base_dir: reading
-title: 阅读
+name: 阅读
 description: 阅读笔记库 —— 外文文章拆解、读书笔记与学习记录
-icon: https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png
-menu_id: reading
+# v1 的 icon 就是卡片大图；v2 拆成 cover（大图）和 icon（底部小图标），
+# 这里保持 v1 的样子：大图用原图，不设小图标（底部回退到主题默认图标）
+cover: https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png
+route:
+  path: reading
+active_menu: reading
+footer:
+  # v1 的笔记本默认不显示许可协议，v2 会继承文章页的默认值，这里显式关掉
+  license: false

@@ -3,7 +3,7 @@ layout: post
 title: Scala中的特质
 date: 2016-02-23
 tags: scala
-category: scala
+categories: scala
 ---
 
 特质的构造顺序

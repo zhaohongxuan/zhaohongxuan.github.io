@@ -3,7 +3,7 @@ layout: post
 title:  "Java中的null引用"
 keywords: "java"
 date: 2016-01-21
-category: java
+categories: java
 tags: java
 ---
 

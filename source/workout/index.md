@@ -1,31 +1,29 @@
 ---
-menu_id: workouts
+active_menu: workouts
 title: ''
 date: 2026-08-23 12:00:00
-comment: false
 breadcrumb: false
-rightbar: ''
+rightbar:
+  enabled: false
 inject:
-  head:
-    - |
-      <style>
-      /* 全屏嵌入页：回收右侧栏空间，主内容铺满可用宽度 */
-      .l_body:has(#workout-dashboard) {
-        grid-template-columns: auto minmax(0, 1fr);
-      }
-      .l_body:has(#workout-dashboard) .l_right {
-        display: none;
-      }
-      .l_body:has(#workout-dashboard) .float-panel {
-        grid-column-end: span 2;
-      }
-      .l_body:has(#workout-dashboard) .md-text.content {
-        padding: 0;
-      }
-      .l_body:has(#workout-dashboard) .page-footer {
-        display: none;
-      }
-      </style>
+  head_end: |
+    <style>
+    /* 全屏嵌入页：回收右侧栏空间，主内容铺满可用宽度 */
+    body:has(#workout-dashboard) .site-workspace {
+      grid-template-columns: var(--leftbar-width) minmax(0, 1fr);
+    }
+    body:has(#workout-dashboard) .site-main {
+      width: 100%;
+      max-width: none;
+      margin-inline: 0;
+    }
+    body:has(#workout-dashboard) .md-text.content {
+      padding: 0;
+    }
+    body:has(#workout-dashboard) .page-footer {
+      display: none;
+    }
+    </style>
 ---
 
 <iframe

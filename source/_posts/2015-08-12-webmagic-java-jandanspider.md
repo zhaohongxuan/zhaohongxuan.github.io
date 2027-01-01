@@ -3,7 +3,7 @@ layout: post
 title:  "根据WebMagic写的一个爬取煎蛋网的小爬虫"
 keywords: "webmagic"
 date: 2015-08-12
-category: java
+categories: java
 tags: java
 ---
 之前研究jsoup，想用jsoup写一个小爬虫，爬煎蛋网的`无聊图`，我也是够无聊的 =.=,挖了个坑过了半个月还没填上，昨天上知乎的时候，

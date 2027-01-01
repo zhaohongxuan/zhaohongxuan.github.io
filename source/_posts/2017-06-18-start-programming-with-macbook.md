@@ -4,7 +4,7 @@ layout: post
 title: 开始自己的Mac人生
 tags: tools/mac
 date: 2017-06-18
-category: 散文随笔
+categories: 散文随笔
 ---
 
 拥有一台mac应该算是从学生时代的愿望，但是苦于囊中羞涩，工作了之后想买但是自己又下不去狠心去买，618期间本来想入手15款的macbook pro，跟女朋友一说这个事情，她说要买就买最新款的，不差那几个钱，所以昨天就和她一起去南京东路苹果直营店买下了一台2017款的没有touch-bar的13寸MacBook Pro。

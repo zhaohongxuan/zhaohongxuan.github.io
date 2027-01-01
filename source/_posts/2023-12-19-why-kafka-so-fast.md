@@ -6,7 +6,7 @@ tags:
   - 消息中间件
   - 高并发
 
-category: [技术随笔]
+categories: [技术随笔]
 ---
 
 ## Kafka为什么这么快（吞吐性高）？

@@ -2,7 +2,7 @@
 title: 和焦虑做朋友
 date: 2022-08-08 11:27
 tags: [焦虑,思考,心流]
-category: 散文随笔
+categories: 散文随笔
 ---
 
 ## 焦虑的产生

@@ -3,7 +3,7 @@ layout: post
 title: Java中的互斥锁和读写锁
 tags: java/thread
 date: 2016-11-26
-category: java
+categories: java
 ---
 
 在JDK5之前，访问共享对象的时候使用的机制只有`synchronized`和`volatile` ，JDK5的并发包里提供了一种新的更加高级的机制：互斥锁ReentrantLock，显式锁是为了弥补内置锁的方法而开发的，两者是互补的关系，显式锁并不能代替内置锁。

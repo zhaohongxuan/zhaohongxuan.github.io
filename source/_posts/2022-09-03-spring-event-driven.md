@@ -2,7 +2,7 @@
 title: Spring 事件驱动的原理
 date: 2022-09-03 17:46
 tags: [java,spring]
-category: 源码解析
+categories: 源码解析
 ---
 
 

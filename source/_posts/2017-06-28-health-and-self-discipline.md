@@ -4,7 +4,7 @@ layout: post
 title: 自律与健康
 tags: 思考
 date: 2017-06-29
-category: 散文随笔
+categories: 散文随笔
 ---
 
 >自律给我自由

@@ -3,7 +3,7 @@ layout: post
 title:  "Scala中的模式匹配"
 keywords: "scala"
 date: 2016-01-14
-category: scala
+categories: scala
 tags: scala
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  "Redis 整合Spring"
 keywords: "redis"
 date: 2015-09-11
-category: spring框架
+categories: spring框架
 tags: redis
 ---
 

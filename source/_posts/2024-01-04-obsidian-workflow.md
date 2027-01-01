@@ -5,7 +5,7 @@ tags:
   - obsidian
   - 卡片笔记
   - 工具效率
-category: 工具效率 
+categories: 工具效率
 cover: https://raw.githubusercontent.com/zhaohongxuan/picgo/master/20240104183635.png 
 ---
 
