@@ -4,7 +4,7 @@ layout: post
 title: Atom优秀package列表（持续更新）
 tags: tools/atom
 date: 2017-07-31
-category: 工具效率
+categories: 工具效率
 ---
 
 Atom,VSCode 都属于Electronic 构建的跨平台编辑器,Atom 属于Github，VSCode属于Microsoft，两个的开源软件在社区里都挺活跃，Sublime也挺好用的，特别是速度，完爆Atom，VSCode 速度要比Atom快不少，那为啥要用Atom呢

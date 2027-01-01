@@ -3,7 +3,7 @@ layout: post
 title: Java内存模型【译】
 date: 2016-05-17
 tags: java/thread
-category: java
+categories: java
 ---
 
 本文翻译自 [Java Memory Model](http://tutorials.jenkov.com/java-concurrency/java-memory-model.html)旨在加深自己对Java Memory Model (JMM)的理解。

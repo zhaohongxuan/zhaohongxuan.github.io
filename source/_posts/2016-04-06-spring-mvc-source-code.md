@@ -3,7 +3,7 @@ layout: post
 title: Spring MVC源码探究
 date: 2016-04-06
 tags: [java/spring]
-category: spring框架
+categories: spring框架
 ---
 
 

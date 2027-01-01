@@ -3,7 +3,7 @@ layout: post
 title:  "使用Scala实现快速排序"
 keywords: "scala"
 date: 2015-12-25
-category: scala
+categories: scala
 tags: scala
 ---
 

@@ -1,76 +1,124 @@
+# Stellar v2 主题配置。
+# v1 的 menubar / site_tree / style / article.auto_excerpt 等结构已不再被读取，
+# 对应关系见 https://xaoxuu.com/wiki/stellar/migration/v1-to-v2/
+
 preconnect:
   - https://gcore.jsdelivr.net
   - https://unpkg.com
   - https://cdn.bootcdn.net
 
 inject:
-  head:
-    - <link rel="shortcut icon" href="/assets/xaoxuu/favicon/favicon.ico">
-    - <meta name="theme-color" content="#f8f8f8">
-    - <link href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.2/css/all.css" rel="stylesheet">
+  head_end: |
+    <meta name="theme-color" content="#f8f8f8">
+    <link rel="shortcut icon" href="/assets/xaoxuu/favicon/favicon.ico">
+    <link href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.2/css/all.css" rel="stylesheet">
 
+# 移动端顶栏：v2 把 v1 列表页顶部的头像/站名移到了这里。
+# enabled 保持 false —— 启用会额外生成桌面端的 Topbar 区域；只配 brand 就能让
+# 首页、分类/标签/归档、笔记本列表在窄屏显示头像和站名（与 v1 一致）。
+topbar:
+  enabled: false
+  brand:
+    image:
+      src: '{config.avatar}'
+      variant: avatar
+    name: '{config.title}'
+    tagline: 做点有趣的事情
+    href: /
 
-menubar:
-  columns: 4
-  items:
+leftbar:
+  brand:
+    image:
+      src: '{config.avatar}'
+      variant: avatar
+    name: '{config.title}'
+    # v1 的副标题支持 "文字1 | 文字2" 悬停切换，v2 只显示一行，取常驻的那一半
+    tagline: 做点有趣的事情
+    href: /
+  menu_columns: 1
+  menu:
     - id: post
-      theme: '#1BCDFC'
+      accent: '#1BCDFC'
       icon: default:documents
       title: Blog
       url: /
     - id: reading
-      theme: '#3DC550'
+      accent: '#3DC550'
       icon: example:notebook
       title: 阅读
       url: /reading/
     - id: workouts
-      theme: '#FA6400'
+      accent: '#FA6400'
       icon: custom:running
       title: 运动
       url: /workout/
 
-site_tree:
+profiles:
   home:
-    sidebar: starter, welcome, recent
-  index_blog:
-    sidebar: starter, welcome, recent
-  index_archive:
-    menu_id: archives
-  topic:
-    menu_id: topic
+    active_menu: post
+    leftbar:
+      widgets: [welcome, recent]
+    rightbar:
+      widgets: []
+  blog_index:
+    active_menu: post
+    leftbar:
+      widgets: [welcome, recent]
+    rightbar:
+      widgets: []
+  post:
+    active_menu: post
+    leftbar:
+      widgets: [recent]
+    rightbar:
+      widgets: [toc]
+  # 普通页面不默认高亮 Blog，按路径匹配菜单（/workout/ 会高亮「运动」）
+  page:
+    active_menu: null
+
+features:
+  # v2 的局部刷新（站内跳转只换正文）遇到页脚里未托管的可执行脚本（busuanzi 统计）会整体放弃，
+  # 实际退化成整页跳转；这里显式关闭，保持 v1 的行为
+  partial_navigation:
+    enabled: false
+  image_optimization:
+    # v1 构建时不抓取远程图片尺寸，这里保持一致；开启后首次 generate/server 会下载正文里的远程图片
+    enabled: false
 
 article:
-  auto_cover: false
-  auto_excerpt: 128
-  share: [wechat, x, email, link]
-  category_color:
+  banner:
+    # v1 不会把 cover 当作文章页横幅背景，这里保持一致；想启用大图横幅改成 true
+    background: false
+  listing:
+    excerpt_length: 128
+  category_colors:
     '技术分享': '#f44336'
-  #npm i hexo-related-popular-posts
-  # related_posts:
-  #   enable: true
-  #   title: 您可能感兴趣的文章
-  #   max_count: 3
+  footer:
+    # v2 分享服务：wechat → qrcode，link 已移除
+    share: [qrcode, x, email]
 
+appearance:
+  typography:
+    content_align: justify
+    font_family:
+      body: '"Helvetica Neue", Helvetica, Arial, system-ui, "Microsoft Yahei", "Segoe UI", -apple-system, Roboto, Ubuntu, sans-serif'
+      code: '"SF Mono", Menlo, Monaco, Consolas, system-ui, "Courier New", monospace, sans-serif'
+  code_block:
+    scrollbar_width: 0px
 
-style:
-  text-align: justify
-  smooth_scroll: false
-  codeblock:
-    scrollbar: 0px
-  font-size:
-    body: 1rem
-  font-family:
-    logo: '"Helvetica Neue", Helvetica, Arial, system-ui, "Microsoft Yahei", "Segoe UI", -apple-system, Roboto, Ubuntu, sans-serif'
-    body: '"Helvetica Neue", Helvetica, Arial, system-ui, "Microsoft Yahei", "Segoe UI", -apple-system, Roboto, Ubuntu, sans-serif'
-    code: '"SF Mono", Menlo, Monaco, Consolas, system-ui, "Courier New", monospace, sans-serif'
-    codeblock: '"SF Mono", Menlo, Monaco, Consolas, system-ui, "Courier New", monospace, sans-serif'
+search:
+  provider: local
+  local:
+    scope: all
+    include_content: true
 
 comments:
-  service: utterances
+  provider: utterances
   utterances:
     repo: zhaohongxuan/zhaohongxuan.github.io
+
 footer:
-   content: | # 支持 Markdown 格式
+  content: | # 支持 Markdown 格式
     本站由 [{author.name}](/) 使用 [{theme.name}]({theme.tree}) 主题创建。
     本博客所有文章除特别声明外，均采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议，转载请注明出处。
     <span id="busuanzi_container_site_pv">本站总访问量<span id="busuanzi_value_site_pv"></span>次</span>

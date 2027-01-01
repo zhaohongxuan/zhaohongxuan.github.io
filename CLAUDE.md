@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Hank's Blog (https://zhaohongxuan.github.io) — a personal blog built with [Hexo](https://hexo.io/) 6.3.0 and the `hexo-theme-stellar` theme (currently 1.44.0). Content is written in Chinese. The blog owner is Hank Zhao (赵宏轩), covering programming, running, reading, and writing.
+Hank's Blog (https://zhaohongxuan.github.io) — a personal blog built with [Hexo](https://hexo.io/) 8.1.2 and the `hexo-theme-stellar` theme (currently 2.0.0). Content is written in Chinese. The blog owner is Hank Zhao (赵宏轩), covering programming, running, reading, and writing.
 
-The stellar theme is a npm dependency (not a git submodule). Upgrade via `npm install hexo-theme-stellar@latest`, then verify `npx hexo generate` builds without errors.
+The stellar theme is a npm dependency (not a git submodule). Upgrade via `npm install hexo-theme-stellar@latest`, then verify `npx hexo generate` builds without errors. Stellar 2.x requires Node.js 22+ and Hexo 8+, and validates `_config.stellar.yml`, collection YAML and page front matter against a strict schema: unknown fields are dropped with a warning and reported by `npx hexo stellar doctor`.
 
 ## Branch Model (important)
 
@@ -15,7 +15,7 @@ The stellar theme is a npm dependency (not a git submodule). Upgrade via `npm in
 
 ## Build & Development
 
-- Node version is pinned in `.nvmrc` (20.8.1).
+- Node version is pinned in `.nvmrc` (22.24.0); Stellar 2.x requires Node.js 22 or newer.
 - Local preview server: `npm run start` (runs `hexo clean` then serves on port 4000).
 - Regenerate static site: `npm run build` (`hexo clean` + `hexo generate`).
 - Create a new post: `npm run draft` (`hexo new draft "Title"`).
@@ -27,12 +27,12 @@ Pushing to the `src` branch triggers `.github/workflows/deploy.yml`, which insta
 
 ## Structure & Conventions
 
-- **Posts**: `source/_posts/*.md`, named `YYYY-MM-DD-slug.md`. Each post's frontmatter follows the `post` scaffold: `title`, `date`, `cover`, `categories` (e.g. `[散文随笔]`, `[技术分享]`), `tags`, and optionally `excerpt` (a short intro shown on listing pages). Posts set `cover:` (empty is fine) rather than a cover image; images are typically external URLs or hosted via the user's `picgo` repo.
+- **Posts**: `source/_posts/*.md`, named `YYYY-MM-DD-slug.md`. Each post's frontmatter follows the `post` scaffold: `title`, `date`, `cover`, `categories` (e.g. `[散文随笔]`, `[技术分享]`), `tags`, and optionally `excerpt` (a short intro shown on listing pages). Posts set `cover:` (empty is fine) rather than a cover image; images are typically external URLs or hosted via the user's `picgo` repo. Use the plural `categories` / `tags` keys — the singular forms were Hexo 1.x conveniences that Stellar 2.x rejects as unknown fields. `category: 工具效率 ` in `2024-01-04-obsidian-workflow.md` was a scalar with a trailing space; it is now `categories: 工具效率`.
 - **Config split**:
-  - `_config.yml` — site-wide Hexo config (title, URL, permalinks, theme, deploy target).
-  - `_config.stellar.yml` — theme-specific options (sidebar widgets, article excerpt length, comments via utterances, font/style). Note: the theme reads `site_tree.*.leftbar`/`rightbar` keys — the existing `sidebar:` key in this file has always been a no-op (the theme default `welcome, recent` applies instead).
+  - `_config.yml` — site-wide Hexo config (title, URL, permalinks, theme, deploy target, feed).
+  - `_config.stellar.yml` — theme-specific options in the Stellar 2.x layout: `leftbar.brand` / `leftbar.menu`, `topbar.brand` (the avatar + site name shown at the top of list pages on mobile; `topbar.enabled` stays `false` so no desktop topbar is generated), `profiles.*` (per-page-type widgets), `article`, `appearance`, `search`, `comments`, `footer`, `features`. The v1 `menubar` / `site_tree` / `style` structures are no longer read.
   - `source/_data/widgets.yml` — custom sidebar widget definitions (e.g. the `welcome` widget).
-- **Pages**: static pages live under `source/` subdirs (`about/`, `categories/`, `tags/`, `projects/`, `workouts/`), each an `index.md` with `menu_id` frontmatter that wires it into the theme's nav.
+- **Pages**: static pages live under `source/` subdirs (`about/`, `categories/`, `tags/`, `projects/`, `workout/`), each an `index.md`. `active_menu` frontmatter highlights a menu item; pages without it fall back to path matching. Notes under `source/reading/` declare `collection: {profile: notebook, id: reading}` and are described by `source/_data/notebooks/reading.yml`.
 - **Scaffolds**: `scaffolds/{post,draft,page}.md` define frontmatter templates for `hexo new`.
-- **Search**: `hexo-algolia` generates `db.json` (gitignored) for Algolia search.
+- **Search**: built-in local search (`search.provider: local` in `_config.stellar.yml`) generates `search.json`. `hexo-algolia` and `hexo-generator-searchdb` were removed in the 2.x upgrade.
 - `assets/` contains only a `placeholder` file; images are not stored in this repo.

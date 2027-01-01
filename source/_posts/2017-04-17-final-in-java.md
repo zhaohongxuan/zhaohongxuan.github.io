@@ -3,7 +3,7 @@ layout: post
 title: Java中final关键字总结
 tags: java
 date: 2017-04-17
-category: java
+categories: java
 ---
 
 final在java中的用法有很多，可以修饰field，可以修饰Method，可以修饰Class，而且final在多线程环境中保证了对象状态的不变性，下面就系统的总结一下Java中final关键字的用法

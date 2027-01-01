@@ -1,8 +1,8 @@
 ---
 title: Spring Environment体系分析
 date: 2021-12-28 17:08:10
-tag: [java/spring,源码分析]
-category: 源码解析
+tags: [java/spring,源码分析]
+categories: 源码解析
 ---
 
 ## Spring Environment 体系

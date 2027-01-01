@@ -3,7 +3,7 @@ layout: post
 title: 使用Btrace来跟踪调试代码
 tags: java/jvm
 date: 2016-09-10
-category: java
+categories: java
 ---
 
 有的时候在写程序的时候可能有些地方的日志没有照顾到，产生了bug，如果到了线上环境，有时候不得不停掉服务重新来加入日志来查看产生bug的地方，这个时候Btrace就派的上用场了，在VisualVM中可以很方便的调试目标程序，而对原有项目没有影响，当然也可以不用VisualVM而使用命令行来实现这个功能。

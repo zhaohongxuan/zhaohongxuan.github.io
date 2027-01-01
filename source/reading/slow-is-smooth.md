@@ -1,9 +1,12 @@
 ---
 title: Slow is Smooth, Smooth is Fast — 慢就是快
 date: 2026-08-20 09:30:00
-notebook: reading
+collection:
+  profile: notebook
+  id: reading
 tags: [English/Reading, 效率]
-pin: true
+listing:
+  priority: 1
 excerpt: 一篇关于"慢就是快"的外文文章拆解，重点提炼"刻意练习中的节奏感"这一观点。
 ---
 

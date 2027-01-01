@@ -3,7 +3,7 @@ layout: post
 title: Java集合中的Fail-fast和Fail-Safe机制
 date: 2016-03-23
 tags: java/collection
-category: java
+categories: java
 ---
 
 ### 1.何为Fail-fast和Fail-Safe机制？

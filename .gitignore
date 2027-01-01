@@ -8,3 +8,4 @@ public/
 .idea
 .ffs_db
 package-lock.json
+source/_data/caches/

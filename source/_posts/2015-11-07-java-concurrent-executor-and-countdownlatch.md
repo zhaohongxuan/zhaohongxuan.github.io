@@ -3,7 +3,7 @@ layout: post
 title:  "Executor任务执行框架的应用"
 keywords: "executor"
 date: 2015-11-09
-category: java
+categories: java
 tags: java
 ---
 

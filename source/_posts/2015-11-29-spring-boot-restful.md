@@ -3,7 +3,7 @@ layout: post
 title:  "使用Spring boot 创建RestFul服务"
 keywords: "spring"
 date: 2015-11-29
-category: spring框架
+categories: spring框架
 tags: [java/spring]
 ---
 

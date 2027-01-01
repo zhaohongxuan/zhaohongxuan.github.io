@@ -2,7 +2,7 @@
 title: Spring静态Bean的原理
 date: 2022-09-21 20:46
 tags: [java,spring]
-category: 源码解析
+categories: 源码解析
 ---
 
 

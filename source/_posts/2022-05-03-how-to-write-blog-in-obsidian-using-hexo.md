@@ -2,7 +2,7 @@
 title: 在Obsidian中写Hexo Blog
 date: 2022-05-03 18:45:29
 tags: linux/rsync obsidian
-category: obsidian
+categories: obsidian
 ---
 
 ## 背景

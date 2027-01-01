@@ -3,7 +3,7 @@ layout: post
 title:  "函数式编程语言Scala的学习（Hello Scala）"
 keywords: "scala"
 date: 2015-12-20
-category: scala
+categories: scala
 tags: scala
 ---
 

@@ -4,7 +4,7 @@ layout: post
 title: intellij idea中使用javap等JDK工具
 tags: java/intellij
 date: 2017-04-17
-category: java
+categories: java
 ---
 
 java工程师平时工作中用到的工具挺多的，比如javap,jstack等，intellij idea 作为宇宙最强java ide idea一样可以帮我们实现这个功能，方法如下：

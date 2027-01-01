@@ -3,7 +3,7 @@ layout: post
 title: Java List实现group by
 date: 2016-08-22
 tags: java/guava
-category: java
+categories: java
 ---
 
 一般情况下我们可能很熟悉在数据库中使用group by来分组一些数据，但是如果数据来源不是数据库的话可能就需要通过在代码中实现group by了

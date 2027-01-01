@@ -10,26 +10,21 @@
     "deploy": "bash scripts/hexo_deploy.sh"
   },
   "hexo": {
-    "version": "6.3.0"
+    "version": "8.1.2"
   },
   "dependencies": {
-    "hexo": "^6.3.0",
-    "hexo-algolia": "^0.1.1",
-    "hexo-deployer-git": "^3.0.0",
-    "hexo-generator-archive": "^0.1.4",
-    "hexo-generator-category": "^0.1.3",
-    "hexo-generator-feed": "^3.0.0",
-    "hexo-generator-index": "^0.2.0",
-    "hexo-generator-searchdb": "^1.0.3",
+    "hexo": "^8.1.2",
+    "hexo-deployer-git": "^4.0.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-feed": "^4.0.0",
+    "hexo-generator-index": "^4.0.0",
     "hexo-generator-sitemap": "^3.0.1",
-    "hexo-generator-tag": "^0.2.0",
+    "hexo-generator-tag": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
-    "hexo-renderer-marked": "^5.0.0",
-    "hexo-renderer-stylus": "^0.3.1",
-    "hexo-server": "^0.3.2",
-    "hexo-symbols-count-time": "^0.4.4",
-    "hexo-theme-stellar": "^1.44.0",
-    "hexo-word-counter": "^0.0.3",
-    "undici": "^7.19.2"
+    "hexo-renderer-marked": "^7.0.1",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-stellar": "^2.0.0"
   }
 }

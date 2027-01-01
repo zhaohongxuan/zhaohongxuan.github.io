@@ -3,7 +3,7 @@ layout: post
 title:  "JDK动态代理和cglib动态代理"
 keywords: "动态代理"
 date: 2015-10-13
-category: java
+categories: java
 tags: cglib
 ---
 
